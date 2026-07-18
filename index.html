@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stub">
+  <div class="reel"></div>
+  <div class="content">
+    <p class="eyebrow">Now Screening &mdash; Your Verdict</p>
+    <h1>Write a Review</h1>
+    <p class="sub">Rate it, review it, tell us if it's worth the ticket price.</p>
+
+    <form id="reviewForm">
+      <div class="field">
+        <label for="movieTitle">Movie Title</label>
+        <input type="text" id="movieTitle" placeholder="e.g. Interstellar" required>
+      </div>
+
+      <div class="field">
+        <label for="genre">Genre</label>
+        <select id="genre" required>
+          <option value="" disabled selected>Select genre</option>
+          <option>Action</option>
+          <option>Drama</option>
+          <option>Comedy</option>
+          <option>Thriller</option>
+          <option>Sci-Fi</option>
+          <option>Horror</option>
+          <option>Romance</option>
+          <option>Animation</option>
+          <option>Documentary</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="reviewerName">Your Name</label>
+        <input type="text" id="reviewerName" placeholder="e.g. Anshu" required>
+      </div>
+
+      <div class="field">
+        <label>Your Rating</label>
+        <div class="stars" id="stars">
+          <span class="star" data-value="1">&#9733;</span>
+          <span class="star" data-value="2">&#9733;</span>
+          <span class="star" data-value="3">&#9733;</span>
+          <span class="star" data-value="4">&#9733;</span>
+          <span class="star" data-value="5">&#9733;</span>
+        </div>
+        <div class="rating-caption" id="ratingCaption"></div>
+      </div>
+
+      <div class="field">
+        <label>Would You Recommend It?</label>
+        <div class="toggle-row">
+          <div class="toggle-opt" id="recYes">Yes</div>
+          <div class="toggle-opt" id="recNo">No</div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="reviewText">Your Review</label>
+        <textarea id="reviewText" placeholder="What worked, what didn't &mdash; give us the full picture." required></textarea>
+      </div>
+
+      <button type="submit" class="submit">Submit Review</button>
+      <div class="status" id="status">Review submitted &mdash; thank you!</div>
+    </form>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
